@@ -1,0 +1,503 @@
+@font-face {
+  font-family: SF Pro Display;
+  src: url('../sf-pro-display-font/SF-Pro-Display-Bold.ttf');
+  font-weight: bold;
+}
+@font-face {
+  font-family: SF Pro Display1;
+  src: url('../sf-pro-display-font/SF-Pro-Display-Light.ttf');
+  font-weight: bold;
+}
+.white-space1{
+  height: 45px;
+}
+.white-space2{
+  height: 20px;
+}
+.white-space3{
+  height: 50px;
+}
+
+.background1{
+ background-color: #000000;
+ background-image: url(/smoke.image/background.png);
+ padding-top: 2%;
+}
+.Viewbutton{
+  background-color: #000000;
+    padding: 10px;
+    color:#FFFFFF !important;
+    font-family:SF Pro Display;
+    font-size: 18px;   
+     border-image-slice: 1; 
+      border-image-source: linear-gradient(45deg, purple, orange) !important;
+  }
+  .smokingimagesecond{
+    text-align: center;
+    width: 50%;
+  }
+  .secondsectionh1{
+    background: linear-gradient(90.82deg, #D800FF -5.82%, #FFBF39 46.02%, #67FFAB 104.27%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 35px;
+    font-weight: 500;
+    font-family:SF Pro Display;
+  }
+  .background6{
+    background-color: #000000;
+    position: relative;
+    overflow: hidden;
+  }
+  .wallpaperimage{
+    position: relative;
+    z-index: 1;
+  }
+  .backgroundborder{
+    padding: 4% 35px;
+    background-color: #000000;
+    
+  }
+  .background4{
+    padding: 4% 0px;
+    background-color: #000000;
+    position: relative;
+  }
+  .background7{
+    padding: 7% 0px;
+    background-color: #000000;
+    overflow: hidden;
+    position: relative;
+  }
+  .featureimage{
+    position: relative;
+    z-index: 1;
+  }
+  .Vector1{
+    position: absolute;
+    top: 0;
+  }
+  .Vector2{
+    position: absolute;
+    top: 23%;
+  }
+  .Vector3{
+    position: absolute;
+    top: 38%;
+  }
+.elementimage{
+  position: relative;
+  z-index: 1;
+}
+.background5{
+  padding: 7% 0px;
+  background-color: #000000;
+  overflow: hidden;
+  position: relative;
+}
+  .background3{
+    padding: 7% 0px;
+    background-color: #000000;
+  }
+  .background8{
+    background-color: #000000;
+    padding: 4% 0px;
+  }
+  .imagecontent{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+  .background2{
+    background-color: #000000;
+    border: 2px solid white;
+    border-image-slice: 1;
+    padding: 40px 0px; 
+    border-image-source: linear-gradient(45deg, purple, orange) !important;
+  }
+  .authorises{
+    color: #FFFFFF4D;
+    text-align: center;
+    font-size: 35px;
+    }
+  .secondsectionh2{
+    color: #FFFFFF;
+    font-size: 67px;
+    font-weight: 700;
+  }
+  .image100{
+    text-align: center;
+  }
+  .secondsectionp{
+    font-size: 19px;
+    color: #ffffff5a;
+    letter-spacing: 1px;
+  }
+  .imagecenter{
+    text-align: center;
+  }
+  .secondtextp{
+    color: #ffffff5a;
+    font-size: 21px;
+    letter-spacing: 2px;
+  }
+  .smoketext{
+    text-align: center;
+    font-size: 200px;
+    background: linear-gradient(90.82deg, #D800FF -5.82%, #FFBF39 46.02%, #67FFAB 104.27%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .smokingimagecolor{
+    text-align: center ;
+  } 
+  .imagepositionimage{
+    position: relative;
+    padding-top: 10%;
+    width: 43%;
+  }
+  .imageposition{
+    background:  linear-gradient(90deg, #D800FF -4.96%, #FFBF39 64.46%, #67FFAB 112.95%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 200px;
+    font-weight: 500;
+    font-family:SF Pro Display;
+    position: absolute;
+  }
+  .smokingart{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 30% 0px;
+  }
+  .smokingart3h1{
+    background: linear-gradient(90.82deg, #D800FF -5.82%, #FFBF39 46.02%, #67FFAB 104.27%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 35px;
+    font-weight: 500;
+    font-family:SF Pro Display;
+    margin-bottom: 2%;
+  }
+  .smokingarth1{
+    background: linear-gradient(90.82deg, #D800FF -5.82%, #FFBF39 46.02%, #67FFAB 104.27%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 35px;
+    font-weight: 500;
+    font-family:SF Pro Display;
+    margin-bottom: 2%;
+  }
+  .smokingart3h2{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: 700;
+  }
+  .smokingarth2{
+    color: #FFFFFF;
+    font-size: 60px;
+    font-weight: 700;
+  }
+  .smokingart4h2{
+    color: #FFFFFF;
+    font-size: 75px;
+    font-weight: 700;
+  }
+  .smokingartp{
+    font-size: 33px;
+    color: #FFFFFF4D;
+  }
+  .smokingart2h2{
+    color: #FFFFFF;
+    font-size: 41px;
+    font-weight: 700;
+  }
+  .secondartname{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 30% 0px;
+  }
+  .imagegroup{
+    text-align: center;
+  }
+  .backgroundtext{
+    text-align: center;
+  }
+  .logoborder{
+    margin-bottom: 3%;
+  }
+  .backgroundtexth1{
+    background: linear-gradient(90.82deg, #D800FF -5.82%, #FFBF39 46.02%, #67FFAB 104.27%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 35px;
+    font-weight: 500;
+    font-family:SF Pro Display;
+  }
+  .backgroundtextp{
+    color: #FFFFFF;
+    font-size: 60px;
+    font-weight: 700;
+    font-family:SF Pro Display;
+    margin-bottom: 5%;
+  }
+  .footerimage{
+    text-align: center;
+  }
+  .footerp{
+    letter-spacing: 22px;
+    color: #FFFFFF80;
+    margin-bottom: 4%;
+  }
+  .footerbutton{
+    display: flex;
+    justify-content: center;
+  }
+  .buttonfooter{
+    border: 1px solid white;
+    display: flex;
+    padding: 8px 18px;
+    color: rgba(255, 255, 255, 1);  
+    font-size: 17px;
+    font-weight: bold;
+    background-color: #000000;
+  }
+  .buttonfooter:hover{
+      color: #FFFFFF;
+  }
+  .icon{
+    margin-top: 3px;
+    margin-right: 8px;
+  }
+  a{
+    text-decoration: none !important;
+  }
+  @media screen and (max-width:830px) and (min-width:766px) {
+    .imagecenter img{
+      width: 100%;
+    }
+    .secondsectionh2{
+      font-size: 28px;
+    }
+    .secondsectionp{
+      font-size: 11px;
+      color:  #ffffff8c;
+    }
+    .background2{
+      padding: 6px 0px;
+    }
+    .image100 img{
+      width: 100%;
+    }
+    .backgroundborder{
+      margin: -1% 0px;
+      padding: 8% 5%;
+    }
+    .border100{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .imageposition{
+      font-size: 124px;
+    }
+    .authorises{
+      font-size: 25px;
+    }
+    .smokingimagecolor img{
+      width: 90%;
+    }
+
+    .smokingart{
+      margin: 30% 0px;
+    }
+    .smokingarth1{
+      margin-bottom: 4%;
+    }
+    .smokingart2h2{
+      font-size: 28px;
+    }
+    .smokingartp {
+      font-size: 24px;
+      color:  #ffffff8c;
+    }
+    .background4{
+      padding: 8% 0px;
+      margin: -1% 0px;
+
+    }
+    .background5{
+      padding: 8% 0px;
+      margin: -1% 0px;
+    }
+    .background7{
+      padding: 8% 0px;
+      margin: -1% 0px;
+    }
+    .smokingart3h2{
+      font-size: 34px;
+    }
+    .secondartname{
+      margin: 15% 0px;
+    }
+    .smokingimagecolor img{
+      width: 100%;
+    }
+    .backgroundtextp{
+      font-size: 50px;
+    }
+    .Vector2{
+      position: absolute;
+      top: 41%;
+    }
+    .elementimage{
+      width: 100%;
+    }
+    .background6{
+      margin: -1% 0px;
+
+    }
+    .smokingart4h2{
+      font-size: 44px;
+    }
+    .background1{
+      padding: 4% 0px;
+      margin: -1% 0px;
+    }
+    .Vector2{
+      display: none;
+    }
+    .Vector3{
+      position: absolute;
+      top: 18%;
+    }
+  }
+  @media screen and (max-width:430px) and (min-width:316px) {
+    .background1{
+      margin: -1% 0px;
+    }
+    .backgroundborder{
+      margin: -1% 0px;
+    }
+    .background7{
+      margin: -1% 0px;
+    }
+    .background4{
+      margin: -1% 0px;
+    }
+    .secondsectionh1{
+      font-size: 47px;
+      text-align: center;
+    }
+    .secondsectionh2{
+      text-align: center;
+      font-size: 37px;
+      margin: 8% 0px;
+    }
+    .secondsectionp{
+      text-align: center;
+      font-size: 15px;
+      color:  #ffffff8c;
+      letter-spacing: 2px;
+    }
+   .buttonstyle{
+    text-align: center;
+    margin: 10% 0px;
+    }
+    .imagecenter img{
+      margin: 10% 0px;
+      width: 100%;
+    }
+    .secondtextp{
+      font-size: 20px;
+      text-align: center;
+      color:  #ffffff8c;
+    }
+    .background5{
+      margin: -1% 0px;
+    }
+    .imageposition{
+      font-size: 60px;
+    }
+    .authorises{
+      font-size: 24px;
+      color:  #ffffff8c;
+    }
+    .imagepositionimage {
+      width: 61%;
+      padding-top: 12%;
+    }
+    .background3{
+      padding: 15% 0px;
+    }
+    .smokingimagecolor img{
+      width: 90%;
+    }
+    .smokingarth1{
+      text-align: center;
+      font-size: 37px;
+      margin-top: -8%;
+    }
+    .smokingart2h2{
+      text-align: center;
+      font-size: 30px;
+      margin: 3% 0px;
+    }
+    .smokingartp{
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: -16%;
+      color:  #ffffff8c;
+
+    }
+    .background8 .row{
+      flex-direction: column-reverse;
+    }
+    .smokingart3h2{
+      text-align: center;
+      font-size: 34px;
+    }
+    .background6 .row{
+      flex-direction: column-reverse;
+    }
+    .wallpaperimage{
+      width: 90%;
+    }
+    .Vector2{
+      position: absolute;
+      top: 2%;
+    }
+    .backgroundtexth1{
+      font-size: 53px;
+    }
+    .backgroundtextp{
+      font-size: 30px;
+    }
+    .backgroundtext{
+      margin: 19% 0px;
+    }
+    .smokingart{
+      text-align: center;
+    }
+    .smokingart4h2{
+      font-size: 46px;
+    }
+    .smokingart3h1{
+      font-size: 33px;
+      margin-bottom: 2%;
+    }
+    .Vector3{
+      position: absolute;
+      top: 13%;
+    }
+    .background8{
+      padding-top: 5%;
+      padding-bottom: 16%;
+    }
+    .logoborder{
+      width: 90%;
+      margin-bottom: 14%;
+    }
+  }
